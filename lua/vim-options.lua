@@ -1,14 +1,13 @@
 vim.cmd("set expandtab")
-vim.cmd("set tabstop=2")
-vim.cmd("set softtabstop=2")
-vim.cmd("set shiftwidth=2")
+vim.cmd("set tabstop=4")
+vim.cmd("set softtabstop=4")
+vim.cmd("set shiftwidth=4")
 vim.cmd("set number relativenumber")
 vim.cmd("se cursorline")
 vim.g.mapleader = " "
 vim.g.have_nerd_font = true
 vim.o.termguicolors = true
 local keymap = vim.keymap
-
 vim.o.sessionoptions = "blank,buffers,curdir,folds,help,tabpages,winsize,winpos,terminal,localoptions"
 -- window management
 keymap.set("n", "<leader>jh", "<C-w>v", { desc = "Split window vertically" }) -- split window vertically

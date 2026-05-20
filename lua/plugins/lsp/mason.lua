@@ -40,10 +40,6 @@ return {
 
 		mason_lspconfig.setup({
 			ensure_installed = {
-				"html",
-				"cssls",
-				"tailwindcss",
-				"svelte",
 				"lua_ls",
 				"harper_ls",
 				"jdtls",
@@ -56,9 +52,7 @@ return {
 
 		mason_tool_installer.setup({
 			ensure_installed = {
-				"prettier", -- Formatter for JS/TS/HTML/CSS
 				"stylua", -- Lua formatter
-				"eslint_d", -- Linter for JS/TS
 				"crlfmt", -- Formatter for Go
 				"clang-format", -- Formatter for C/C++
 				"google-java-format", -- Formatter for Java
